@@ -2,7 +2,7 @@
 
 ### BASE URL : `http://3.36.79.14`
 
-* [`완료된 API` - 완료된 API](완료된API)
+* [`API 진척도` - API 진척도](API 진척도)
 
 ## 🧞‍♀️user
 * [`/users/signin` - 로그인](로그인)
