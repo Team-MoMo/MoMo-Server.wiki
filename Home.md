@@ -12,7 +12,7 @@ API 명세서
    
   
 ## diary
-* [`/diarys` - 다이어리 조회](다이어리 월별 조회)
+* [`/diarys` - 다이어리 조회](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EC%9B%94%EB%B3%84-%EC%A1%B0%ED%9A%8C)
 
 
 ## sentence
