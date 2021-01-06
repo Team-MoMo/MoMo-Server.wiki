@@ -2,7 +2,7 @@ Welcome to the MoMo-Server wiki!
 
 API 명세서
 
-### BASE URL : `3.36.79.14`
+### BASE URL : `http://3.36.79.14`
 
 * [`완료된 API` - 완료된 API](완료된API)
 
