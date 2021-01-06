@@ -10,6 +10,7 @@ API 명세서
 * [`/users/signin` - 로그인](로그인)
 * [`/users/signup` - 회원가입](회원가입)
 * [`/users/:id/password` - 비밀번호확인](비밀번호확인)
+* [`/users/password/temp` - 비밀번호찾기](비밀번호찾기)
    
   
 ## diary
