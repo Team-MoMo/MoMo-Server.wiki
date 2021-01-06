@@ -9,7 +9,7 @@ API 명세서
 ## user
 * [`/users/signin` - 로그인](로그인)
 * [`/users/signup` - 회원가입](회원가입)
-* [`/users/:id/password - 비밀번호확인](비밀번호확인)
+* [`/users/:id/password` - 비밀번호확인](비밀번호확인)
    
   
 ## diary
