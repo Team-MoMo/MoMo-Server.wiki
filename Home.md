@@ -1,12 +1,10 @@
-Welcome to the MoMo-Server wiki!
-
-API 명세서
+# API 명세서
 
 ### BASE URL : `http://3.36.79.14`
 
 * [`완료된 API` - 완료된 API](완료된API)
 
-## user
+## 🧞‍♀️user
 * [`/users/signin` - 로그인](로그인)
 * [`/users/signup` - 회원가입](회원가입)
 * [`/users` - 회원전체조회](회원전체조회)
@@ -18,7 +16,7 @@ API 명세서
 * [`/users/password/temp` - 비밀번호찾기](비밀번호찾기)
    
   
-## diary
+## 🖋diary
 * [`/diarys` - 다이어리 월별 조회](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EC%9B%94%EB%B3%84-%EC%A1%B0%ED%9A%8C)
 * [`/diarys` - 다이어리 깊이 조회](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EA%B9%8A%EC%9D%B4%EC%A1%B0%ED%9A%8C)
 * [`/diarys` - 다이어리 필터 조회](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%ED%95%84%ED%84%B0-%EC%A1%B0%ED%9A%8C)
@@ -28,8 +26,8 @@ API 명세서
 * [`/diarys/:id` - 다이어리 수정](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EC%88%98%EC%A0%95)
 * [`/diarys/:id` - 다이어리 삭제](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EC%82%AD%EC%A0%9C)
 
-## sentence
+## 📚sentence
 * [`/sentences` - 문장 조회](문장조회)
 
-## emotion
+## 😙emotion
 * [`/emotions` - 감정 조회](감정조회)
