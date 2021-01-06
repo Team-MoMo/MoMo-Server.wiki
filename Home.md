@@ -10,7 +10,6 @@ API 명세서
 * [`/users/signin` - 로그인](로그인)
 * [`/users/signup` - 회원가입](회원가입)
 * [`/users` - 회원전체조회](회원전체조회)
-* [`/users` - 회원전체조회](회원전체조회)
 * [`/users/:id` - 회원조회](회원조회)
 * [`/users/:id/alarm - 알람변경](알람변경)
 * [`/users/:id/password - 비밀번호변경](비밀번호변경)
