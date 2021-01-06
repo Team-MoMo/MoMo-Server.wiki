@@ -2,7 +2,7 @@
 
 ### BASE URL : `http://3.36.79.14`
 
-* [`API 진척도` - API 진척도](API 진척도)
+* [`API진척도` - API진척도](API진척도)
 
 ## 🧞‍♀️user
 * [`/users/signin` - 로그인](로그인)
@@ -31,3 +31,5 @@
 
 ## 😙emotion
 * [`/emotions` - 감정 조회](감정조회)
+
+
