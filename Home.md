@@ -35,5 +35,5 @@
 | [온보딩 문장 조회](온보딩문장조회)                                                                                                | /sentences/onboarding  | GET            |O| 영현|
 | [감정 조회](감정조회)                                                                                                | /emotions   | GET            |O| 영현|
 
-## 중간과제 제출 이전 API 진척도
+<br>
 ### 🔗 [이전 API 진척도](이전-API-진척도)
