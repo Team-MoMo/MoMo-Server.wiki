@@ -1,19 +1,22 @@
-# API 명세서
+# ✔ BASE URL 
+###  `http://momodiary.ga`
+<br>
 
-### 🎈 BASE URL : `http://3.36.79.14`
-<br/>
+# 🧾 API 명세서 
+### 🔗 [[Swagger] MoMo API docs](https://momodiary.ga/docs/#/)
+<br>
 
-### 📊 API 진척도
+# 📊 API 진척도 & 뷰
 
 
 | 기능                                                                                                               | URL                  | 메소드            | 구현여부      | 담당자      |
 | ------------------------------------------------------------------------------------------------------------------ | ---------------------| ---------------- | ---------------- | ---------------- | 
-| [이메일 중복확인](이메일 중복확인)                                                                                               | /users/signin        | GET
+| [이메일중복확인](이메일중복확인)  | /users/signin        | GET |O| 채원|
 | [회원가입](회원가입)                                                                                               | /users/signin        | POST            |O| 채원|
 | [로그인](로그인)                                                                                                   | /users/signup        | POST            |O| 채원|
-| [애플 로그인](로그인)                                                                                                   | /users/signup/apple  | POST            | | 채원|
-| [구글 로그인](구글 로그인)                                                                                                   | /users/signup/social | POST            |O| 채원|
-| [카카오 로그인](카카오 로그인)                                                                                                   | /users/signup/social | POST            |O| 채원|
+| [애플로그인](애플로그인)                                                                                                   | /users/signup/apple  | POST            | | 채원|
+| [구글로그인](구글로그인)                                                                                                   | /users/signup/social | POST            |O| 채원|
+| [카카오로그인](카카오로그인)                                                                                                   | /users/signup/social | POST            |O| 채원|
 | [회원전체조회](회원전체조회)                                                                                       | /users               | GET             |O| 영현|
 | [회원조회](회원조회)                                                                                               | /users/:id           | GET             |O| 영현|
 | [알람변경](알람변경)                                                                                               | /users/:id/alarm     | PUT             |O| 영현|
@@ -25,7 +28,7 @@
 | [다이어리 필터 조회](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%ED%95%84%ED%84%B0-%EC%A1%B0%ED%9A%8C)| /diaries  | GET            |O| 영우|
 | [다이어리 통계 조회](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%ED%86%B5%EA%B3%84-%EC%A1%B0%ED%9A%8C)| /diaries/statistics  | GET            |O| 영우|
 | [다이어리 조회](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EC%A1%B0%ED%9A%8C)| /diaries/:id  | GET            | | 영우|
-| [최근 다이어리 조회]()| /diaries/recent  | GET            |O| 영우|
+| [최근다이어리조회](최근다이어리조회)| /diaries/recent  | GET            |O| 영우|
 | [다이어리 추가](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EA%B9%8A%EC%9D%B4%EC%A1%B0%ED%9A%8C)| /diaries  | POST            | | 영우|
 | [다이어리 수정](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EC%88%98%EC%A0%95)| /diaries/:id  | PUT            | | 영우|
 | [다이어리 삭제](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EC%82%AD%EC%A0%9C)| /diaries/:id  | DELETE            | | 영우|
