@@ -32,5 +32,5 @@
 | [다이어리 삭제](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EC%82%AD%EC%A0%9C)| /diaries/:id  | DELETE            |O| 영우|
 | [문장 등록](문장등록)                                                                                                | /sentences  | POST            |O| 영현|
 | [문장 조회](문장조회)                                                                                                | /sentences  | GET            |O| 영현|
-| [온보딩 문장 조회](문장조회)                                                                                                | /sentences/onboarding  | GET            |O| 영현|
+| [온보딩 문장 조회](온보딩문장조회)                                                                                                | /sentences/onboarding  | GET            |O| 영현|
 | [감정 조회](감정조회)                                                                                                | /emotions   | GET            |O| 영현|
