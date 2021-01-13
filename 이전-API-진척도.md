@@ -1,0 +1,1 @@
+![중간 이전 api진척도](https://user-images.githubusercontent.com/60434971/104499496-8c6fa000-5620-11eb-8555-f270be934c5b.JPG)
