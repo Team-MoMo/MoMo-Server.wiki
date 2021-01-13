@@ -14,7 +14,7 @@
 | [이메일중복확인](이메일중복확인)  | /users/signup        | GET |O| 채원|
 | [회원가입](회원가입)                                                                                               | /users/signup        | POST            |O| 채원|
 | [로그인](로그인)                                                                                                   | /users/signin        | POST            |O| 채원|
-| [애플로그인](애플로그인)                                                                                                   | /users/signin  | POST            | | 채원|
+| [애플로그인](애플로그인)                                                                                                   | /users/signin/social  | POST            | | 채원|
 | [구글로그인](구글로그인)                                                                                                   | /users/signin/social | POST            |O| 채원|
 | [카카오로그인](카카오로그인)                                                                                                   | /users/signin/social | POST            |O| 채원|
 | [회원전체조회](회원전체조회)                                                                                       | /users               | GET             |O| 영현|
