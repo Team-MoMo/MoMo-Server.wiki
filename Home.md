@@ -28,7 +28,7 @@
 | [일기 생성](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EA%B9%8A%EC%9D%B4%EC%A1%B0%ED%9A%8C)| /diaries  | POST            |O| 영우|
 | [일기 전체 조회 및 깊이 / 필터별 조회](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%ED%95%84%ED%84%B0-%EC%A1%B0%ED%9A%8C)| /diaries  | GET            |O| 영우|
 | [일기통계 조회](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%ED%86%B5%EA%B3%84-%EC%A1%B0%ED%9A%8C)| /diaries/statistics  | GET            |O| 영우|
-| [최근 작성된 일기 조회](최근다이어리조회)| /diaries/recent  | GET            |O| 영우|
+| [일기 작성이 안된 가장 최근 날짜조회](일기-작성이-안된-가장-최근-날짜-조회)| /diaries/recent  | GET            |O| 영우|
 | [일기 조회](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EC%A1%B0%ED%9A%8C)| /diaries/:id  | GET            |O| 영우|
 | [일기 수정](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EA%B9%8A%EC%9D%B4%EC%A1%B0%ED%9A%8C)| /diaries/:id  | PUT            |O| 영우|
 | [다이어리 삭제](https://github.com/Team-MoMo/MoMo-Server/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EC%82%AD%EC%A0%9C)| /diaries/:id  | DELETE            |O| 영우|
